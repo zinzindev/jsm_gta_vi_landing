@@ -2,7 +2,7 @@ import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 import gsap from 'gsap';
 
-function FirstVideo() {
+const FirstVideo = () => {
 	const videoRef = useRef(null);
 
 	useGSAP(() => {
@@ -35,16 +35,16 @@ function FirstVideo() {
 		<section className='first-vd-wrapper'>
 			<div className='h-dvh'>
 				<video
-					className='first-vd'
 					ref={videoRef}
 					muted
 					playsInline
 					preload='auto'
 					src='/videos/output1.mp4'
+					className='first-vd'
 				/>
 			</div>
 		</section>
 	);
-}
+};
 
 export default FirstVideo;

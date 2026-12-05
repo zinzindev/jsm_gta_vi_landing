@@ -32,7 +32,6 @@ const SecondVideo = () => {
 	return (
 		<section className='lucia'>
 			<div className='h-dvh'>
-				{/* <div> */}
 				<video
 					ref={videoRef}
 					muted
