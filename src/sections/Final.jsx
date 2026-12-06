@@ -15,7 +15,7 @@ const Final = () => {
 				end: '90% top',
 				scrub: true,
 				pin: true,
-				markers: true,
+				// markers: true,
 			},
 		});
 
@@ -25,7 +25,7 @@ const Final = () => {
 				start: 'top 80%',
 				end: '90% top',
 				scrub: true,
-				markers: true,
+				// markers: true,
 			},
 		});
 
